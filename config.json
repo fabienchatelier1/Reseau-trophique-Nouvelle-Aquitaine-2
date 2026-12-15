@@ -42,8 +42,8 @@
     "graphProperties": {
       "maxEdgeSize": 4.0,
       "minEdgeSize": 4.0,
-      "minNodeSize": 1,
-      "maxNodeSize": 7
+      "minNodeSize": 0.5,
+      "maxNodeSize": 1.5
     },
     "mouseProperties": {
       "maxRatio": 20,
